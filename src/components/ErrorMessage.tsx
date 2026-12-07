@@ -4,7 +4,10 @@ interface ErrorMessageProps {
 function ErrorMessage({message}: ErrorMessageProps){
     return (
 
+        <>
+        <h1>Ошибка!!</h1>
         <div>{message}</div>
+        </>
 
     )
 }
