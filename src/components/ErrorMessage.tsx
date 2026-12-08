@@ -3,16 +3,10 @@ interface ErrorMessageProps {
 }
 function ErrorMessage({message}: ErrorMessageProps){
     return (
-
-<<<<<<< HEAD
-        <div>Описание: {message}</div>
-=======
         <>
-        <h1>Ошибка!!</h1>
-        <div>{message}</div>
+            <h1>Ошибка!!</h1>
+            <div>Описание: {message}</div>
         </>
->>>>>>> frontend-updates
-
     )
 }
 

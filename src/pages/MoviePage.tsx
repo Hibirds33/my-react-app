@@ -28,28 +28,27 @@ function MoviePage(){
      const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null); 
   const navigate = useNavigate();
-    useEffect(()=> {
-        const controller = new AbortController();
-        async function load() {
-            if(!id )return;
-            try {
-                const data = await movieDatails(id, controller.signal)
-                setMovieDetal(data ?? null)
+    useEffect(() => {
+    if (!id) return;
+    const controller = new AbortController();
+    setLoading(true);
+    setError(null);
+    
+    async function load() {
+        try {
+            const data = await movieDatails(id, controller.signal);
+            setMovieDetal(data);
+        } catch (err) {
+            if (err instanceof Error && err.name !== 'AbortError') {
+                setError(err.message);
             }
-            catch(err) {
-                if (err instanceof Error && err.name !== "AbortError") {
-                 setError(err.message);
-                }
-            }
-             finally {
-        if (!controller.signal.aborted) {
-          setLoading(false);
+        } finally {
+            if (!controller.signal.aborted) setLoading(false);
         }
-      }  
-        }
-        load()
-        return () => controller.abort();
-    }, [movieDetal])
+    }
+    load();
+    return () => controller.abort();
+}, [id]);
     return (
         <>
       <button onClick={() => navigate(-1)}>← Назад</button>
