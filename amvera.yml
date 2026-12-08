@@ -1,0 +1,14 @@
+meta:
+  environment: nodejs-browser
+  toolchain:
+    name: npm
+    version: "20"
+
+build:
+  skip: false
+  additionalCommands: npm run build
+  artifacts:
+    "dist/*": /
+
+run:
+  spa: true
