@@ -4,8 +4,8 @@ SPA для поиска фильмов с детальной информаци�
 
 🔗 [Живое демо](https://cinemareact-alexandr322.mia0.amvera.tech/)
 
-![страница поиска](./screenShots/скрин.png)
-![карточка фильма](./screenShots/movieDatails.png)
+![страница поиска](./screanShots/скрин.png)
+![карточка фильма](./screanShots/movieDatails.png)
 
 ## ✨ Функционал
 
