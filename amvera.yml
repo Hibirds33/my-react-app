@@ -1,14 +1,10 @@
 meta:
-  environment: nodejs-browser
+  environment: static_web
   toolchain:
     name: npm
     version: "20"
-
 build:
-  skip: false
-  additionalCommands: npm run build
+  additionalCommands: null
   artifacts:
-    "dist/*": /
-
-run:
-  spa: true
+    dist/*: /
+run: {}
