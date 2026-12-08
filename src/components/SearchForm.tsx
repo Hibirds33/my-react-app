@@ -13,10 +13,13 @@ function SearchForm({
     
     <div className="movieCards">{dataMovie && dataMovie.Search?.map((movie)=> {
         return (
-            <div className="movieCard" key={movie.imdbID}>
-                <img src={movie.Poster} alt="" />
-                <Link to={`/movie/${movie.imdbID}`}>{movie.Title}</Link>
-            </div>
+          <div className="movieCard" key={movie.imdbID}>
+    {movie.Poster !== 'N/A' 
+        ? <img src={movie.Poster} alt={`Постер: ${movie.Title}`} />
+        : <div className="poster-placeholder">Нет постера</div>
+    }
+    <Link to={`/movie/${movie.imdbID}`}>{movie.Title}</Link>
+</div>
         )
 
     })}</div>
