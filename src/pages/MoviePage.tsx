@@ -36,7 +36,7 @@ function MoviePage(){
     
     async function load() {
         try {
-            const data = await movieDatails(id, controller.signal);
+            const data = await movieDatails(id!, controller.signal);
             setMovieDetal(data);
         } catch (err) {
             if (err instanceof Error && err.name !== 'AbortError') {
