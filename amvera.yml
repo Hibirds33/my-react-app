@@ -1,14 +1,13 @@
 meta:
-  environment: static_web
+  environment: node
   toolchain:
     name: npm
     version: "20"
 
 build:
   skip: false
-  additionalCommands: npm run build
-  artifacts:
-    "dist/*": /
 
 run:
-  spa: true
+  command: npm run build && npx vite preview --host 0.0.0.0 --port 80
+  containerPort: 80
+
