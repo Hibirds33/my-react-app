@@ -22,6 +22,14 @@ SPA для поиска фильмов с детальной информаци�
 - **Vite** — сборка
 - **OMDB API** — данные о фильмах
 
+  ## 🧠 Чему я научился в проекте
+- Настройка **React Router** (BrowserRouter, Routes, Link, useParams, useNavigate)
+- Работа с **внешним API с ключом** через `.env` и `import.meta.env`
+- **Типизация API-ответов** в TypeScript
+- **`AbortController`** для отмены запросов при смене страницы
+- **Loading / Error / Success** состояния в `useEffect`
+- Деплой SPA на **Amvera Cloud**
+
 ## 🚀 Запуск локально
 
 ```bash
